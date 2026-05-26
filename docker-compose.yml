@@ -1,0 +1,8 @@
+services:
+  news-agent:
+    build: .
+    image: news-agent:latest
+    env_file:
+      - .env
+    stdin_open: true
+    tty: true
